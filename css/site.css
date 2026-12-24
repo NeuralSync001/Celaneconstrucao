@@ -230,6 +230,49 @@ html[data-buttons="tonal"] .btn--secondary {
   justify-self: center;
 }
 
+.reference-gallery {
+  --padt: 72px;
+  --padb: 80px;
+}
+
+.reference-gallery__head > p {
+  max-width: 46ch;
+}
+
+.reference-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s-6) var(--s-4);
+}
+
+.reference-gallery__item {
+  display: grid;
+  align-content: start;
+  gap: var(--s-3);
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.reference-gallery__item h3 {
+  margin: 0;
+}
+
+.reference-gallery__photo {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.reference-gallery__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .project-detail-footer {
   padding-block: var(--s-5);
 }
@@ -251,6 +294,16 @@ html[data-buttons="tonal"] .btn--secondary {
 }
 
 @media (max-width: 639px) {
+  .reference-gallery {
+    --padt: 64px;
+    --padb: 64px;
+  }
+
+  .reference-gallery__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-5) var(--s-4);
+  }
+
   .service-offer {
     --padt: 80px;
     --padb: 32px;
@@ -361,6 +414,11 @@ html[data-buttons="tonal"] .btn--secondary {
   .project-comparison {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--s-4);
+  }
+
+  .reference-gallery__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-5) var(--s-4);
   }
 
   .project-comparison__item,
